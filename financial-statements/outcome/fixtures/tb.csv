@@ -1,0 +1,10 @@
+account,type,balance
+Bank,asset,5200
+Receivables,asset,1800
+Equipment,asset,3000
+Payables,liability,-900
+Loan,liability,-2000
+Owner capital,equity,-3000
+Sales,income,-6000
+Rent,expense,1440
+Software,expense,460

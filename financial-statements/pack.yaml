@@ -1,0 +1,31 @@
+name: financial-statements
+version: 1.0.0
+category: accounting
+summary: "produce an income statement and balance sheet from a trial balance and prove assets = liabilities + equity"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public documentation and standard practice"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: financial-statements-from-trial-balance
+outcome: "produce an income statement and balance sheet from a trial balance and prove assets = liabilities + equity"
+inputs: "trial balance CSV (account,type,balance) with types asset|liability|equity|income|expense"
+tools: [python3]
+compute: own
+domain_knowledge: "net income closes to retained earnings; balance sheet identity A = L + E"
+verification: L2
+evidence: "outcome/results.json (run r_446545256a, route python-stdlib, 2026-12-04; 1 checks passed)"
+reliability: "3/3"
+cost: "measured: ~0.07s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS, Linux, Windows; Python 3.9+ stdlib only"
+routes:
+  - id: python-stdlib
+    cost: free
+    run: python3 code/statements.py --help
+    needs: {tools: [python3]}
+    description: "our stdlib script on any machine with Python 3.9+"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

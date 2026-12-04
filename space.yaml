@@ -1,0 +1,9 @@
+id: accounting-public
+title: "Accounting (public packs)"
+category: business
+category_title: "Business"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the accounting space: 6 complete public packs."
+license: MIT
+env: []

@@ -1,0 +1,6 @@
+customer,invoice,due_date,amount
+Acme,INV-1,2026-12-10,500
+Acme,INV-2,2026-11-20,300
+Beta,INV-3,2026-10-15,700
+Beta,INV-4,2026-08-01,250
+Gamma,INV-5,2026-09-20,120

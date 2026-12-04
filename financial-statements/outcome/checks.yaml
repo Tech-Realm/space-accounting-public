@@ -1,0 +1,4 @@
+checks:
+  - name: statements-fixture
+    run: "python3 code/statements.py outcome/fixtures/tb.csv"
+    expect_regex: "net_income 4100\\.00[\\s\\S]*assets 10000\\.00 liabilities 2900\\.00 equity 7100\\.00\\nidentity OK"

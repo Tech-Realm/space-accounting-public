@@ -1,0 +1,4 @@
+checks:
+  - name: aging-fixture
+    run: "python3 code/aging.py outcome/fixtures/inv.csv --asof 2026-12-01"
+    expect_regex: "current=500\\.00 1-30=300\\.00 31-60=700\\.00 61-90=120\\.00 90\\+=250\\.00 sum=1870\\.00"

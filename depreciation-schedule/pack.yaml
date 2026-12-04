@@ -1,0 +1,31 @@
+name: depreciation-schedule
+version: 1.0.0
+category: accounting
+summary: "produce a straight-line or double-declining depreciation schedule that ends at salvage value"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public documentation and standard practice"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: fixed-asset-depreciation
+outcome: "produce a straight-line or double-declining depreciation schedule that ends at salvage value"
+inputs: "cost, salvage value, useful life (years), method"
+tools: [python3]
+compute: own
+domain_knowledge: "straight-line = (cost - salvage)/life; DDB rate = 2/life, never below salvage"
+verification: L2
+evidence: "outcome/results.json (run r_0e5d00c6a8, route python-stdlib, 2026-12-04; 2 checks passed)"
+reliability: "3/3"
+cost: "measured: ~0.18s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS, Linux, Windows; Python 3.9+ stdlib only"
+routes:
+  - id: python-stdlib
+    cost: free
+    run: python3 code/depreciation.py --help
+    needs: {tools: [python3]}
+    description: "our stdlib script on any machine with Python 3.9+"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

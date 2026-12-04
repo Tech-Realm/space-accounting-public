@@ -1,0 +1,4 @@
+checks:
+  - name: taxsum-fixture
+    run: "python3 code/taxsum.py outcome/fixtures/lines.csv"
+    expect_regex: "rate 17% net 1500\\.00 tax 255\\.00[\\s\\S]*total net 2000\\.00 tax 270\\.00 gross 2270\\.00"

@@ -1,0 +1,7 @@
+checks:
+  - name: straight-line
+    run: "python3 code/depreciation.py --cost 10000 --salvage 1000 --life 5"
+    expect_regex: "year 1 depreciation 1800\\.00[\\s\\S]*final_book_value 1000\\.00"
+  - name: double-declining
+    run: "python3 code/depreciation.py --cost 10000 --salvage 1000 --life 5 --method ddb"
+    expect_regex: "year 1 depreciation 4000\\.00[\\s\\S]*final_book_value 1000\\.00"

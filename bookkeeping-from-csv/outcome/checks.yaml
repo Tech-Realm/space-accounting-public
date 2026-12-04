@@ -1,0 +1,7 @@
+checks:
+  - name: books-balance
+    run: "python3 code/book.py outcome/fixtures/tx.csv outcome/fixtures/rules.csv"
+    expect_regex: "debits 2500\\.00 credits 2500\\.00 BALANCED"
+  - name: suspense-flagged
+    run: "python3 code/book.py outcome/fixtures/tx.csv outcome/fixtures/rules.csv"
+    expect_regex: "suspense_lines 1"

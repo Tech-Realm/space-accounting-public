@@ -1,0 +1,31 @@
+name: ar-aging-report
+version: 1.0.0
+category: accounting
+summary: "build an accounts-receivable aging report (current, 1-30, 31-60, 61-90, 90+ days) from open invoices"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public documentation and standard practice"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: receivables-aging
+outcome: "build an accounts-receivable aging report (current, 1-30, 31-60, 61-90, 90+ days) from open invoices"
+inputs: "open invoices CSV (customer,invoice,due_date,amount) + as-of date"
+tools: [python3]
+compute: own
+domain_knowledge: "aging buckets by days past due drive collections and bad-debt provisions"
+verification: L2
+evidence: "outcome/results.json (run r_7e4cee354c, route python-stdlib, 2026-12-04; 1 checks passed)"
+reliability: "3/3"
+cost: "measured: ~0.06s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS, Linux, Windows; Python 3.9+ stdlib only"
+routes:
+  - id: python-stdlib
+    cost: free
+    run: python3 code/aging.py --help
+    needs: {tools: [python3]}
+    description: "our stdlib script on any machine with Python 3.9+"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

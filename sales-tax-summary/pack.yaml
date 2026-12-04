@@ -1,0 +1,31 @@
+name: sales-tax-summary
+version: 1.0.0
+category: accounting
+summary: "summarise output tax by rate from invoice lines for a sales-tax/VAT return"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own code and spec, written from public documentation and standard practice"
+status: tested
+level: L2
+public_candidate: true
+outcome_id: sales-tax-return-summary
+outcome: "summarise output tax by rate from invoice lines for a sales-tax/VAT return"
+inputs: "invoice lines CSV (invoice,net,rate)"
+tools: [python3]
+compute: own
+domain_knowledge: "tax = net x rate per line; returns report net and tax per rate band"
+verification: L2
+evidence: "outcome/results.json (run r_6c3b3787b0, route python-stdlib, 2026-12-04; 1 checks passed)"
+reliability: "3/3"
+cost: "measured: ~0.06s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS, Linux, Windows; Python 3.9+ stdlib only"
+routes:
+  - id: python-stdlib
+    cost: free
+    run: python3 code/taxsum.py --help
+    needs: {tools: [python3]}
+    description: "our stdlib script on any machine with Python 3.9+"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

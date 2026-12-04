@@ -1,0 +1,4 @@
+checks:
+  - name: reconcile-fixture
+    run: "python3 code/reconcile.py outcome/fixtures/bank.csv outcome/fixtures/ledger.csv"
+    expect_regex: "matched 3\\nunmatched_bank 1 -15.50\\nunmatched_ledger 1 -300.00"
