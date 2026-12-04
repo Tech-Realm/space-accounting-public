@@ -9,12 +9,12 @@
 
 | Pack | Version | Summary | Keys (env names) | Checks |
 |---|---|---|---|---|
-| [ar-aging-report](ar-aging-report/) | 1.0.0 | build an accounts-receivable aging report (current, 1-30, 31-60, 61-90, 90+ days) from open invoices | - | L2 test-verified · 1/1 via python-stdlib · reliability 4/4 |
-| [bank-reconciliation](bank-reconciliation/) | 1.0.0 | reconcile a bank statement against the ledger and list unmatched items | - | L2 test-verified · 1/1 via python-stdlib · reliability 6/6 |
-| [bookkeeping-from-csv](bookkeeping-from-csv/) | 1.0.0 | turn a bank transactions CSV into balanced double-entry journal lines and a trial balance | - | L2 test-verified · 2/2 via python-stdlib · reliability 4/4 |
-| [depreciation-schedule](depreciation-schedule/) | 1.0.0 | produce a straight-line or double-declining depreciation schedule that ends at salvage value | - | L2 test-verified · 2/2 via python-stdlib · reliability 4/4 |
-| [financial-statements](financial-statements/) | 1.0.0 | produce an income statement and balance sheet from a trial balance and prove assets = liabilities + equity | - | L2 test-verified · 1/1 via python-stdlib · reliability 4/4 |
-| [sales-tax-summary](sales-tax-summary/) | 1.0.0 | summarise output tax by rate from invoice lines for a sales-tax/VAT return | - | L2 test-verified · 1/1 via python-stdlib · reliability 4/4 |
+| [ar-aging-report](ar-aging-report/) | 1.0.0 | build an accounts-receivable aging report (current, 1-30, 31-60, 61-90, 90+ days) from open invoices | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
+| [bank-reconciliation](bank-reconciliation/) | 1.0.0 | reconcile a bank statement against the ledger and list unmatched items | - | L2 test-verified · 1/1 via python-stdlib · reliability 12/12 |
+| [bookkeeping-from-csv](bookkeeping-from-csv/) | 1.0.0 | turn a bank transactions CSV into balanced double-entry journal lines and a trial balance | - | L2 test-verified · 2/2 via python-stdlib · reliability 10/10 |
+| [depreciation-schedule](depreciation-schedule/) | 1.0.0 | produce a straight-line or double-declining depreciation schedule that ends at salvage value | - | L2 test-verified · 2/2 via python-stdlib · reliability 10/10 |
+| [financial-statements](financial-statements/) | 1.0.0 | produce an income statement and balance sheet from a trial balance and prove assets = liabilities + equity | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
+| [sales-tax-summary](sales-tax-summary/) | 1.0.0 | summarise output tax by rate from invoice lines for a sales-tax/VAT return | - | L2 test-verified · 1/1 via python-stdlib · reliability 10/10 |
 
 Keys this space uses (names only; values stay in each user's vault): none
 

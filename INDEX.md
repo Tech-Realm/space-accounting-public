@@ -15,7 +15,7 @@ Goal: Build an accounts-receivable aging report (current, 1-30, 31-60, 61-90, 90
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### bank-reconciliation 1.0.0
 
@@ -27,7 +27,7 @@ Goal: Reconcile a bank statement against the ledger and list unmatched items.
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 6/6
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 12/12
 
 ### bookkeeping-from-csv 1.0.0
 
@@ -39,7 +39,7 @@ Goal: Turn a bank transactions CSV into balanced double-entry journal lines and 
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 2/2 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 2/2 via python-stdlib · reliability 10/10
 
 ### depreciation-schedule 1.0.0
 
@@ -51,7 +51,7 @@ Goal: Produce a straight-line or double-declining depreciation schedule that end
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 2/2 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 2/2 via python-stdlib · reliability 10/10
 
 ### financial-statements 1.0.0
 
@@ -63,7 +63,7 @@ Goal: Produce an income statement and balance sheet from a trial balance and pro
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 
 ### sales-tax-summary 1.0.0
 
@@ -75,5 +75,5 @@ Goal: Summarise output tax by rate from invoice lines for a sales-tax/VAT return
 - keys: none
 - tools: python3
 - tested with: claude-opus-4
-- checks: L2 test-verified · 1/1 via python-stdlib · reliability 4/4
+- checks: L2 test-verified · 1/1 via python-stdlib · reliability 10/10
 <!-- lp:generated:end -->
